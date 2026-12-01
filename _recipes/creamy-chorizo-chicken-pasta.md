@@ -3,7 +3,7 @@ layout: recipe
 title: Creamy Chorizo Chicken Pasta
 source: Chef Jack Ovens
 date: 2026-11-30
-img: assets\img\recipes\Cr_Ch_Ch.jpeg
+img: assets/img/recipes/Cr_Ch_Ch.jpeg
 meal_type:
 servings: 5
 prep_time: 50 min

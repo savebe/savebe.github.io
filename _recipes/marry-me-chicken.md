@@ -3,7 +3,7 @@ layout: recipe
 title: Marry Me Chicken
 source: Chef Jack Ovens
 date: 2026-06-24
-img: assets\img\recipes\Marryme.png # replace with your own photo in assets/img/recipes/
+img: assets/img/recipes/Marryme.png # replace with your own photo in assets/img/recipes/
 meal_type: 
 servings: 5
 prep_time: 60 min # 10 min prep + 20 min cook
