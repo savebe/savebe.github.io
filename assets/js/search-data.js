@@ -60,6 +60,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipes/spinach-zucchini-pasta-with-salmon/";
+            },},{id: "recipes-creamy-chorizo-chicken-pasta",
+          title: 'Creamy Chorizo Chicken Pasta',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipes/creamy-chorizo-chicken-pasta/";
             },},{
         id: 'social-github',
         title: 'GitHub',
